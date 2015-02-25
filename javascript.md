@@ -1,10 +1,14 @@
 # JavaScript
 
-## Beginner
+* [Beginner](#beginner)
+* [Intermediate](#intermediate)
+* [Advanced](#advanced)
+
+## <a name="beginner"></a>Beginner
 [Codecademy](http://www.codecademy.com/en/tracks/javascript)
 [Khan Academy](https://www.khanacademy.org/computing/computer-programming/programming)
 
-## Intermediate
+## <a name="intermediate"></a>Intermediate
 [Coderbyte](http://coderbyte.com/)
 
-## Advanced
+## <a name="advanced"></a>Advanced
